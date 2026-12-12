@@ -4,7 +4,7 @@
 
 | 下载文件 | 平台 | 应用版本 |
 | --- | --- | --- |
-| 随记-Windows-0.2.1.zip | Windows 10 / 11 x64 | 0.2.1 |
+| suiji-Windows-0.2.1.zip | Windows 10 / 11 x64 | 0.2.1 |
 | suiji_0.3.0_all.deb | Ubuntu 24.04 GNOME 为主要适配目标 | 0.3.0 预览版 |
 
 ## 功能

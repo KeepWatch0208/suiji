@@ -6,7 +6,7 @@ Windows 与 Ubuntu 的轻量图文随记：全局快捷键呼出，粘贴文字�
 
 | 平台 | 当前版本 | 下载文件 |
 | --- | --- | --- |
-| Windows 10 / 11 x64 | 0.2.1 | `随记-Windows-0.2.1.zip` |
+| Windows 10 / 11 x64 | 0.2.1 | `suiji-Windows-0.2.1.zip` |
 | Ubuntu GNOME（主要面向 24.04） | 0.3.0 预览版 | `suiji_0.3.0_all.deb` |
 
 Ubuntu 版已完成代码、Qt 窗口流程和包结构检查，尚未在 Ubuntu 实机验证安装、截图授权与 Wayland 聚焦。详细验证范围见 [Release 说明](RELEASE_NOTES.md)。
