@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <AssemblyName>随记</AssemblyName><RootNamespace>Suiji</RootNamespace>
+    <OutputPath>dist\</OutputPath><PlatformTarget>x64</PlatformTarget>
+    <ApplicationManifest>src\app.manifest</ApplicationManifest>
+    <ApplicationIcon>assets\suiji.ico</ApplicationIcon><Optimize>true</Optimize>
+    <AppConfig>src\Suiji.exe.config</AppConfig>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/><Reference Include="System.Core"/><Reference Include="System.Drawing"/>
+    <Reference Include="System.Windows.Forms"/><Reference Include="System.Runtime.Serialization"/>
+    <Reference Include="System.Xml"/><Reference Include="System.Xaml"/>
+    <Reference Include="WindowsBase"/><Reference Include="PresentationCore"/><Reference Include="PresentationFramework"/>
+    <Compile Include="src\*.cs"/>
+    <EmbeddedResource Include="src\MainWindow.xaml"><LogicalName>Suiji.MainWindow.xaml</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="assets\suiji.ico"><LogicalName>Suiji.AppIcon.ico</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>

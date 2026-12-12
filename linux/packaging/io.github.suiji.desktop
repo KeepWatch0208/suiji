@@ -1,0 +1,22 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Suiji
+Name[zh_CN]=随记
+GenericName=Quick Notes
+GenericName[zh_CN]=随手记录
+Comment=Capture text, links and images into portable HTML notes
+Comment[zh_CN]=随手收集文字、链接、图片，关闭时保存
+Exec=suiji
+Icon=suiji
+Terminal=false
+Categories=Utility;Office;
+Keywords=note;capture;clipboard;随记;截图;
+StartupNotify=true
+StartupWMClass=suiji
+Actions=NewNote;
+
+[Desktop Action NewNote]
+Name=Write a note
+Name[zh_CN]=写一条随记
+Exec=suiji --toggle

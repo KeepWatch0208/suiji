@@ -1,0 +1,8 @@
+artifacts/
+obj/
+*.user
+*.suo
+*.tmp
+dist/
+__pycache__/
+*.pyc
